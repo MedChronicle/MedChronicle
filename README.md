@@ -137,14 +137,13 @@ Check out my repositories: **[github.com/MedChronicle?tab=repositories](https://
 
 <br/>
 
-## 🚀 Some GitHub Insights
+## 📈 Contribution Activity
 
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=301771662" target="_blank" style="display: block" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=301771662&image_size=auto&color_scheme=dark" width="auto" height="auto">
-    <img alt="Dashboard stats of @MedChronicle" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=301771662&image_size=auto&color_scheme=light" width="auto" height="auto">
-  </picture>
-</a>
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/MedChronicle/MedChronicle/main/activity/activity.svg" alt="Contribution activity: streaks, busiest day, daily chart and yearly heatmap" width="100%"/>
+
+</div>
 
 <br/>
 
