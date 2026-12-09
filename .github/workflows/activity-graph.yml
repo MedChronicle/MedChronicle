@@ -8,7 +8,7 @@ on:
     branches:
       - main
     paths:
-      - ".github/scripts/generate_activity.py"
+      - "scripts/generate_activity.py"
       - ".github/workflows/activity-graph.yml"
 
 permissions:
@@ -26,8 +26,9 @@ jobs:
 
       - name: Generate activity graph
         env:
-          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
-        run: python .github/scripts/generate_activity.py "${{ github.repository_owner }}" activity/activity.svg
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_activity.py "${{ github.repository_owner }}" activity/activity.svg
 
       - name: Commit and push
         run: |
